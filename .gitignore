@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database and output files
+*.db
+*.parquet
+temp_parquets/
+*.xlsx
+*.csv
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
